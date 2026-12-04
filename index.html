@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Brighton AI Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div>
+    <p class="hello" id="hello">Hello 👋</p>
+    <h1>Make anything you can imagine.</h1>
+  </div>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section id="home" class="view active">
+    <div class="grid">
+      <button class="tile" data-go="chat"><span>💬</span><b>AI Chat</b><small>Ask anything</small></button>
+      <button class="tile" data-go="writer"><span>✍️</span><b>AI Writer</b><small>Letters &amp; stories</small></button>
+      <button class="tile" data-go="image"><span>🎨</span><b>AI Image</b><small>Pictures from text</small></button>
+      <button class="tile" data-go="video"><span>🎬</span><b>AI Video</b><small>Clips from prompts</small></button>
+      <button class="tile" data-go="study"><span>📚</span><b>AI Study</b><small>Learn any topic</small></button>
+      <button class="tile" data-go="translator"><span>🌍</span><b>AI Translator</b><small>Any language</small></button>
+    </div>
+  </section>
+
+  <!-- CHAT -->
+  <section id="chat" class="view">
+    <h2>AI Chat</h2>
+    <div id="chatLog" class="log"></div>
+    <form class="composer" data-tool="chat">
+      <input type="text" placeholder="Ask me anything…" autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- WRITER -->
+  <section id="writer" class="view">
+    <h2>AI Writer</h2>
+    <p class="hint">Describe what to write: a letter, a story, a message.</p>
+    <form class="panel" data-tool="writer">
+      <textarea rows="4" placeholder="Write a polite letter asking for a school fee extension…" required></textarea>
+      <button type="submit">Write it</button>
+    </form>
+    <div class="output" id="writerOut"></div>
+  </section>
+
+  <!-- IMAGE -->
+  <section id="image" class="view">
+    <h2>AI Image</h2>
+    <p class="hint">Describe the picture you want.</p>
+    <form class="panel" data-tool="image">
+      <textarea rows="3" placeholder="A lion watching the sunset over Nairobi…" required></textarea>
+      <button type="submit">Generate</button>
+    </form>
+    <div class="output" id="imageOut"></div>
+  </section>
+
+  <!-- VIDEO -->
+  <section id="video" class="view">
+    <h2>AI Video</h2>
+    <p class="hint">Describe a short clip. Needs a video service connected.</p>
+    <form class="panel" data-tool="video">
+      <textarea rows="3" placeholder="A drone flying over green tea fields…" required></textarea>
+      <button type="submit">Create video</button>
+    </form>
+    <div class="output" id="videoOut"></div>
+  </section>
+
+  <!-- STUDY -->
+  <section id="study" class="view">
+    <h2>AI Study</h2>
+    <p class="hint">Ask for an explanation of any academic topic.</p>
+    <form class="panel" data-tool="study">
+      <textarea rows="3" placeholder="Explain photosynthesis for Form 2…" required></textarea>
+      <button type="submit">Explain</button>
+    </form>
+    <div class="output" id="studyOut"></div>
+  </section>
+
+  <!-- TRANSLATOR -->
+  <section id="translator" class="view">
+    <h2>AI Translator</h2>
+    <form class="panel" data-tool="translator">
+      <select id="targetLang">
+        <option>Swahili</option>
+        <option>English</option>
+        <option>French</option>
+        <option>Arabic</option>
+        <option>Spanish</option>
+        <option>Somali</option>
+      </select>
+      <textarea rows="4" placeholder="Type the text to translate…" required></textarea>
+      <button type="submit">Translate</button>
+    </form>
+    <div class="output" id="translatorOut"></div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="history" class="view">
+    <h2>History</h2>
+    <div id="historyList" class="log"></div>
+    <button id="clearHistory" class="ghost">Clear history</button>
+  </section>
+
+  <!-- PROFILE -->
+  <section id="profile" class="view">
+    <h2>My Profile</h2>
+    <form class="panel" id="profileForm">
+      <label>Your name</label>
+      <input type="text" id="nameInput" placeholder="e.g. Brighton">
+      <button type="submit">Save</button>
+    </form>
+    <p class="hint" id="saved"></p>
+  </section>
+
+</main>
+
+<nav class="bottom">
+  <button data-go="home" class="on">🏠<small>Home</small></button>
+  <button data-go="chat">💬<small>Chat</small></button>
+  <button data-go="history">🕘<small>History</small></button>
+  <button data-go="profile">👤<small>Profile</small></button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
