@@ -2,11 +2,10 @@
 // Brighton AI Studio - app logic
 // ------------------------------------------------------------
 // SECURITY: never put private AI API keys in this file.
-// Set API_BASE_URL to YOUR secure backend, which holds the keys
-// and forwards requests to the AI provider.
-// While it is empty, the app answers with demo text.
+// API_BASE_URL points to YOUR secure backend, which holds the
+// keys and forwards requests to the AI provider.
 // ------------------------------------------------------------
-const API_BASE_URL = "";
+const API_BASE_URL = "https://brighton-ai.brightonodhiambo496.workers.dev";
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
